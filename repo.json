@@ -1,0 +1,69 @@
+{
+  "name": "Lyra Collection",
+  "packages": [
+    {
+      "id": "com.34306.labelfade",
+      "name": "LabelFade",
+      "version": "1.0.0",
+      "author": "34306",
+      "description": "Прозрачность подписей под иконками",
+      "zip": "Packages/Catalog/LabelFade.zip"
+    },
+    {
+      "id": "com.34306.cleardock",
+      "name": "ClearDock",
+      "version": "1.0.0",
+      "author": "34306",
+      "description": "Фон и тень дока",
+      "zip": "Packages/Catalog/ClearDock.zip"
+    },
+    {
+      "id": "com.34306.nopagedots",
+      "name": "NoPageDots",
+      "version": "1.0.0",
+      "author": "34306",
+      "description": "Скрытие индикатора страниц",
+      "zip": "Packages/Catalog/NoPageDots.zip"
+    },
+    {
+      "id": "dev.killywilly.anitime",
+      "name": "Anime Clock (AniTime)",
+      "version": "1.2.0",
+      "author": "killywilly",
+      "zip": "Packages/AniTime.zip",
+      "description": "Размер, положение и цвет часов"
+    },
+    {
+      "id": "dev.killywilly.cylinder",
+      "name": "Cylinder (page effects)",
+      "version": "1.4.0",
+      "author": "killywilly",
+      "zip": "Packages/Cylinder.zip",
+      "description": "Эффекты перелистывания страниц"
+    },
+    {
+      "id": "dev.killywilly.dragcoef",
+      "name": "Drag Coefficient",
+      "version": "1.0.1",
+      "author": "twport",
+      "zip": "Packages/DragCoefficient.zip",
+      "description": "Скорость системных анимаций"
+    },
+    {
+      "id": "dev.killywilly.gravityshake",
+      "name": "Gravity · Arm Shake",
+      "version": "2.1.0",
+      "author": "twport",
+      "zip": "Packages/Gravity.zip",
+      "description": "Arm Shake · порог встряхивания, число импульсов и пауза между срабатываниями"
+    },
+    {
+      "id": "dev.killywilly.trolllock",
+      "name": "TrollLock (toggle)",
+      "version": "1.1.1",
+      "author": "twport",
+      "zip": "Packages/TrollLock.zip",
+      "description": "Положение часов и оформление замка"
+    }
+  ]
+}
